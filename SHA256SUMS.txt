@@ -1,0 +1,8 @@
+﻿832ee6c410c172179c2d40011364a13c6f9a4b660978b2e5e76e563910960c7b  .\raw\20261204_before\a6c6cd25c412b6f615fd67cf86a33ca1.zip
+bbc96a19b81573e20b84bfb0a4e71ffa06e86c44ece9128d2e61a62d5fcac483  .\raw\20261204_before\extracted\中表2-2-00(中央)-115年縣(市)長選舉各政黨、無黨籍及未經政黨推薦之候選人得票數(率)表.xls
+3d00342f188e2ba1499fbabb9320e0370e6447945afc619aca2c6e92ad28f1cb  .\raw\20261204_before\extracted\中表5-2-00(中央)-115年縣(市)長選舉候選人資歷統計表.xls
+64b56aa622127b0134d4de4462377a8c3fd63a550a2ed89abf2b9aad60775d49  .\raw\20261204_before\extracted\中表6-2-00(中央)-115年縣(市)長選舉當選人資歷統計表.xls
+8692c545e53463bb25e04aa0077fc3eaafb3ba8c9a34bac189124c87f9641100  .\raw\20261204_before\extracted\中表8-2-00(中央)-115年縣(市)長選舉候選人及當選人性別統計表.xls
+8695c9953691694b97b2fe22986249c1d71f72e87bc1c3735094e7e59493eac2  .\raw\20261204_before\extracted\全國投開票所完成時間.xls
+8203b85c69ef90ce09897932ab80d438538a1580584b24c3caff7d6ede775268  .\raw\20261204_before\extracted\縣市長.zip
+ae4a14e4fdda1a8760cecf5b6d2ae50f9654ff28e9422a7f8ec7e210aa98bbec  .\raw\20261204_before\extracted\縣表11-1-00(中央)-115年直轄市、縣(市)長選舉結果清冊.xls
